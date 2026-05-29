@@ -17,6 +17,20 @@ The system consists of:
 
 ---
 
+## 🔗 Live Project Links
+
+### 🌐 Frontend Website (Vercel Deployment)
+
+https://underwater-debris-detection-using-y-chi.vercel.app/
+
+### 🤖 YOLOv8 Live Model Demo (Hugging Face Spaces)
+
+https://huggingface.co/spaces/SrushtiSatte/underwater_debris_detection_yolov8
+
+The frontend website is deployed using Vercel, while the trained YOLOv8 deep learning model is hosted separately on Hugging Face Spaces for real-time inference and prediction.
+
+---
+
 ## 🧠 Key Features
 
 * 🔍 Real-time underwater debris detection
